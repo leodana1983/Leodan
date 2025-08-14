@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte Diario de Operaciones</title>
+    <style>
+        /* Estilos CSS para un diseño limpio y profesional */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f7f9;
+            color: #333;
+            margin: 0;
+            padding: 15px;
+        }
+        .form-container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 25px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #0056b3;
+        }
+        label {
+            display: block;
+            margin-top: 20px;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+        input[type="text"],
+        input[type="number"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box; /* Importante para el padding */
+            font-size: 16px;
+        }
+        textarea {
+            resize: vertical; /* Permite al usuario cambiar la altura */
+            min-height: 100px;
+        }
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 30px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>Reporte Diario de Operaciones</h1>
+
+        <form action="URL_PARA_PROCESAR_EL_FORMULARIO" method="POST">
+
+            <label for="fecha">FECHA 📆</label>
+            <input type="date" id="fecha" name="fecha" required>
+
+            <label for="recurso">RECURSO 🧑‍🔧</label>
+            <select id="recurso" name="recurso" required>
+                <option value="">-- Seleccione un recurso --</option>
+                <option value="recurso_1">Recurso Alpha</option>
+                <option value="recurso_2">Recurso Bravo</option>
+                <option value="recurso_3">Recurso Charlie</option>
+                <option value="recurso_4">Recurso Delta</option>
+            </select>
+
+            <label for="encargado">ENCARGADO UNIDAD</label>
+            <input type="text" id="encargado" name="encargado_unidad">
+
+            <label for="id_jefe">ID JEFE CUADRILLA</label>
+            <input type="text" id="id_jefe" name="id_jefe_cuadrilla">
+
+            <label for="id_personal">ID PERSONAL OPERATIVO</label>
+            <input type="text" id="id_personal" name="id_personal_operativo">
+
+            <label for="id_permiso_legal">ID PERMISO LEGAL 🪪</label>
+            <input type="text" id="id_permiso_legal" name="id_permiso_legal">
+
+            <label for="id_permiso_especial">ID PERMISO ESPECIAL</label>
+            <input type="text" id="id_permiso_especial" name="id_permiso_especial">
+            
+            <label for="id_licencia_medica">ID LICENCIA MÉDICA</label>
+            <input type="text" id="id_licencia_medica" name="id_licencia_medica">
+
+            <label for="total_personal">TOTAL PERSONAL</label>
+            <input type="number" id="total_personal" name="total_personal" min="0" placeholder="Ej: 5">
+
+            <label for="tipo_movil">TIPO MÓVIL 🚛🛻</label>
+            <select id="tipo_movil" name="tipo_movil">
+                <option value="">-- Seleccione tipo de móvil --</option>
+                <option value="camioneta">Camioneta</option>
+                <option value="camion_3_4">Camión 3/4</option>
+                <option value="furgon">Furgón</option>
+                <option value="maquinaria">Maquinaria Pesada</option>
+                <option value="otro">Otro</option>
+            </select>
+
+            <label for="patente">PATENTE 📝</label>
+            <input type="text" id="patente" name="patente" placeholder="Ej: ABCD-12">
+
+            <label for="km_actual">KM ACTUAL</label>
+            <input type="number" id="km_actual" name="km_actual" min="0" placeholder="Ej: 150000">
+
+            <label for="combustible">COMBUSTIBLE MOVIL (%)</label>
+            <input type="number" id="combustible" name="combustible_porcentaje" min="0" max="100" placeholder="Ej: 75">
+
+            <label for="saldo_tarjeta">SALDO 💳 ⛽</label>
+            <input type="text" id="saldo_tarjeta" name="saldo_tarjeta" placeholder="Ej: $15.000">
+
+            <label for="codigo_actividad">CÓDIGO ACTIVIDAD</label>
+            <input type="text" id="codigo_actividad" name="codigo_actividad">
+
+            <label for="sector">PREDIO / SECTOR</label>
+            <input type="text" id="sector" name="predio_sector">
+
+            <label for="tipo_apertura">TIPO APERTURA</label>
+            <select id="tipo_apertura" name="tipo_apertura">
+                <option value="">-- Seleccione tipo de apertura --</option>
+                <option value="manual">Manual</option>
+                <option value="mecanizada">Mecanizada</option>
+                <option value="quimica">Química</option>
+            </select>
+
+            <label for="observaciones">OBSERVACIONES</label>
+            <textarea id="observaciones" name="observaciones" placeholder="Describa cualquier novedad, problema o detalle adicional aquí..."></textarea>
+
+            <button type="submit">Enviar Reporte</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
